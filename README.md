@@ -2,6 +2,8 @@
 
 윈도우 PC에서 오픈파일럿 기기에 **NEOS(운영체제)** 와 **OPTECH Branch** 를 넣어 주는 프로그램입니다.
 
+![설치 프로그램 첫 화면](images/home.png)
+
 ## 받기
 
 [Releases(배포 파일)](https://github.com/OPTECH-KR/optech-c2-installer/releases/latest) 에서 `OPTECH_C2_설치프로그램_1.0.zip` 을 받으세요.
