@@ -6,7 +6,7 @@
 
 ## 받기
 
-[Releases(배포 파일)](https://github.com/OPTECH-KR/optech-c2-installer/releases/latest) 에서 `OPTECH_C2_설치프로그램_1.0.zip` 을 받으세요.
+[Releases(배포 파일)](https://github.com/OPTECH-KR/optech-c2-installer/releases/latest) 에서 `OPTECH_C2_설치프로그램_1.1.zip` 을 받으세요.
 
 ## 쓰는 법
 
@@ -21,6 +21,7 @@
 
 - ① NEOS 설치: 르프로3(x720), 원플러스 3T
 - ② Branch 설치: NEOS가 들어 있는 기기 (USB 케이블 또는 와이파이)
+  - C2는 PC에 꽂지 말고 고속 충전기에 꽂아서 와이파이 방식으로 하세요.
 
 
 ## 커뮤니티
